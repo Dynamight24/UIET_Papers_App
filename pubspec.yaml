@@ -1,0 +1,17 @@
+name: uiet_papers
+description: UIET Past Papers - Flutter
+publish_to: 'none'
+version: 0.0.1
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+  file_picker: ^5.2.5
+  url_launcher: ^6.2.7
+  http_parser: ^4.0.0
+
+flutter:
+  uses-material-design: true
